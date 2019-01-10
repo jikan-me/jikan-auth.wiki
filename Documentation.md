@@ -1,3 +1,5 @@
+This API is beta and PoC.
+
 ## Getting Started
 `composer require jikan-me/jikan`
 
@@ -65,7 +67,7 @@ $jikan->addManga(
     new \JikanAuth\Request\Manga\MangaAddRequest(1, 1, 1, 1, 1)
 );
 ```
-**Arguments respectively:** `anime ID (int)`, `status (int)`, `score (int) [1-10]`, `volumes read (int)`, `chapters read (int)`
+**Arguments respectively:** `manga ID (int)`, `status (int)`, `score (int) [1-10]`, `volumes read (int)`, `chapters read (int)`
 
 
 ***
@@ -77,7 +79,7 @@ $jikan->editManga(
     new \JikanAuth\Request\Manga\MangaEditRequest(1, 1, 1, 1, 5)
 );
 ```
-**Arguments respectively:** `anime ID (int)`, `status (int)`, `score (int) [1-10]`, `volumes read (int)`, `chapters read (int)`
+**Arguments respectively:** `manga ID (int)`, `status (int)`, `score (int) [1-10]`, `volumes read (int)`, `chapters read (int)`
 
 ***
 
@@ -88,7 +90,7 @@ $jikan->deleteManga(
     new \JikanAuth\Request\Manga\MangaDeleteRequest(1)
 );
 ```
-**Arguments respectively:** `anime ID (int)`
+**Arguments respectively:** `manga ID (int)`
 
 
 ***
