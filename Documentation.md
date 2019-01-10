@@ -7,6 +7,7 @@ require_once __DIR__ . '/vendor/autoload.php';
 
 $jikan = new \JikanAuth\Client\MalClient();
 ```
+You can pass your own instance of Guzzle in `MalClient`, incase you're wanting to proxy your request.
 
 ## Methods
 
