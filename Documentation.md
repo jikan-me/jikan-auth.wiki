@@ -1,5 +1,3 @@
-# Documentation
-
 ## Getting Started
 `composer require jikan-me/jikan`
 
