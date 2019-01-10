@@ -58,3 +58,37 @@ $jikan->deleteAnime(
 
 ***
 
+### Manga List : Add
+Add a manga to your list
+```php
+$jikan->addManga(
+    new \JikanAuth\Request\Manga\MangaAddRequest(1, 1, 1, 1, 1)
+);
+```
+**Arguments respectively:** `anime ID (int)`, `status (int)`, `score (int) [1-10]`, `volumes read (int)`, `chapters read (int)`
+
+
+***
+
+### Manga List : Edit
+Edit a manga that's already on your list. You can use this to update the chapter/volume count for a manga.
+```php
+$jikan->editManga(
+    new \JikanAuth\Request\Manga\MangaEditRequest(1, 1, 1, 1, 5)
+);
+```
+**Arguments respectively:** `anime ID (int)`, `status (int)`, `score (int) [1-10]`, `volumes read (int)`, `chapters read (int)`
+
+***
+
+### Manga List : Delete
+Remove a manga from your list.
+```php
+$jikan->deleteManga(
+    new \JikanAuth\Request\Manga\MangaDeleteRequest(1)
+);
+```
+**Arguments respectively:** `anime ID (int)`
+
+
+***
