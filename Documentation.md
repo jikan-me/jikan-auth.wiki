@@ -1,7 +1,7 @@
 This API is beta and PoC.
 
 ## Getting Started
-`composer require jikan-me/jikan`
+`composer require jikan-me/jikan-auth`
 
 ## Initialization
 ```php
